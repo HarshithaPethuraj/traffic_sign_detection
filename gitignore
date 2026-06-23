@@ -1,0 +1,13 @@
+# data and large artifacts
+traf/
+yolo_ds/
+yolo_runs/
+*.zip
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# keep model weights tracked with git-lfs if large; otherwise comment these out
+# ssd_traffic.pth
+# yolov8_traffic.pt
